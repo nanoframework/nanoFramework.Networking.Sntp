@@ -1,0 +1,71 @@
+<Project Sdk="nanoFramework.NET.Sdk/1.0.0-preview.34">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <RootNamespace>nanoFramework.Networking.Sntp</RootNamespace>
+    <AssemblyName>nanoFramework.Networking.Sntp</AssemblyName>
+
+    <AssemblyTitle>nanoFramework.Networking.Sntp</AssemblyTitle>
+    <AssemblyCompany>nanoFramework Contributors</AssemblyCompany>
+    <AssemblyProduct>nanoFramework.Networking.Sntp</AssemblyProduct>
+    <AssemblyCopyright>Copyright (c) .NET Foundation and Contributors</AssemblyCopyright>
+    <GenerateAssemblyTitleAttribute>false</GenerateAssemblyTitleAttribute>
+    <GenerateAssemblyCompanyAttribute>false</GenerateAssemblyCompanyAttribute>
+    <GenerateAssemblyProductAttribute>false</GenerateAssemblyProductAttribute>
+    <GenerateAssemblyCopyrightAttribute>false</GenerateAssemblyCopyrightAttribute>
+    <GenerateAssemblyConfigurationAttribute>false</GenerateAssemblyConfigurationAttribute>
+    <GenerateRepositoryUrlAttribute>false</GenerateRepositoryUrlAttribute>
+
+    <SignAssembly>true</SignAssembly>
+    <AssemblyOriginatorKeyFile>key.snk</AssemblyOriginatorKeyFile>
+    <DelaySign>false</DelaySign>
+    <Deterministic>true</Deterministic>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>portable</DebugType>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <ContinuousIntegrationBuild Condition="'$(TF_BUILD)' == 'true'">True</ContinuousIntegrationBuild>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+
+    <NanoIsCoreLibrary>true</NanoIsCoreLibrary>
+    <NanoGenerateStubsDirectory>bin\$(Configuration)\Stubs</NanoGenerateStubsDirectory>
+    <NanoGenerateSkeletonProjectName>nf_networking_sntp</NanoGenerateSkeletonProjectName>
+    <NBGV_EmitThisAssemblyClass>false</NBGV_EmitThisAssemblyClass>
+
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>nanoFramework.Networking.Sntp</PackageId>
+    <Title>nanoFramework.Networking.Sntp</Title>
+    <Authors>nanoframework</Authors>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <DevelopmentDependency>false</DevelopmentDependency>
+    <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+    <PackageReadmeFile>docs\README.md</PackageReadmeFile>
+    <PackageIcon>images\nf-logo.png</PackageIcon>
+    <PackageProjectUrl>https://nanoframework.net</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/nanoframework/nanoFramework.Networking.Sntp</RepositoryUrl>
+    <Copyright>Copyright (c) .NET Foundation and Contributors</Copyright>
+    <PackageTags>nanoFramework C# csharp netmf netnf sntp</PackageTags>
+    <PackageDescription>This package includes the nanoFramework.Networking.Sntp assembly for nanoFramework C# projects.</PackageDescription>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="nanoFramework.CoreLibrary" Version="2.0.0-preview.137" />
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.405">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>build; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Nerdbank.GitVersioning" Version="3.10.94">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>build; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="$(OutputPath)$(AssemblyName).pe" Pack="true" PackagePath="lib\netnano1.0\" />
+    <None Include="$(OutputPath)$(AssemblyName).pdbx" Pack="true" PackagePath="lib\netnano1.0\" />
+    <None Include="..\assets\readme.txt" Pack="true" PackagePath="" />
+    <None Include="..\README.md" Pack="true" PackagePath="docs\" />
+    <None Include="..\assets\nf-logo.png" Pack="true" PackagePath="images\" />
+    <None Include="..\LICENSE.md" Pack="true" PackagePath="" />
+  </ItemGroup>
+</Project>
