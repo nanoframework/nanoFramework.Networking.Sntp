@@ -7,12 +7,9 @@ on:
   pull_request:
 
 jobs:
-  check_package_lock:
-    name: nanoFramework
-    uses: nanoframework/nf-tools/.github/workflows/check-package-lock.yml@main
   check_nuget_latest:
     name: nanoFramework
-    uses: nanoframework/nf-tools/.github/workflows/check-packages-updated.yml@main
+    uses: nanoframework/nf-tools/.github/workflows/check-packages-updated-v2.yml@main
     secrets: inherit
     with:
       solution: 'nanoFramework.Networking.Sntp.slnx'
