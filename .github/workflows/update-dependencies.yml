@@ -19,4 +19,4 @@ jobs:
     uses: nanoframework/nf-tools/.github/workflows/update-dependencies.yml@main
     secrets: inherit
     with:
-      solutionsToCheck: 'nanoFramework.Networking.Sntp.sln'
+      solutionsToCheck: 'nanoFramework.Networking.Sntp.slnx'

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="NuGet.Config" />
+    <File Path="version.json" />
+  </Folder>
+  <Project Path="nanoFramework.Networking.Sntp/nanoFramework.Networking.Sntp.csproj">
+    <Deploy />
+  </Project>
+</Solution>
