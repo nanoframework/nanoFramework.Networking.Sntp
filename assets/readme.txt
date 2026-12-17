@@ -1,21 +1,40 @@
-                           _____                                            _    
-   _ __   __ _ _ __   ___ |  ___| __ __ _ _ __ ___   _____      _____  _ __| | __
-  | '_ \ / _` | '_ \ / _ \| |_ | '__/ _` | '_ ` _ \ / _ \ \ /\ / / _ \| '__| |/ /
-  | | | | (_| | | | | (_) |  _|| | | (_| | | | | | |  __/\ V  V / (_) | |  |   < 
-  |_| |_|\__,_|_| |_|\___/|_|  |_|  \__,_|_| |_| |_|\___| \_/\_/ \___/|_|  |_|\_\
-                                                                               
-===================================================================================
+   _   _  _____ _____
+  | \ | ||  ___|_   _|
+  |  \| || |__   | |
+  | . ` ||  __|  | |
+ _| |\  || |___  | |
+(_)_| \_/\____/  \_/
 
-API docs: https://docs.nanoframework.net/api/nanoFramework.Networking.Sntp.html
 
-Browse our samples repository: https://github.com/nanoframework/samples
+                        ______                                           _
+                        |  ___|                                         | |
+ _ __   __ _ _ __   ___ | |_ _ __ __ _ _ __ ___   _____      _____  _ __| | __
+| '_ \ / _` | '_ \ / _ \|  _| '__/ _` | '_ ` _ \ / _ \ \ /\ / / _ \| '__| |/ /
+| | | | (_| | | | | (_) | | | | | (_| | | | | | |  __/\ V  V / (_) | |  |   <
+|_| |_|\__,_|_| |_|\___/|_| |_|  \__,_|_| |_| |_|\___| \_/\_/ \___/|_|  |_|\_\
 
-Check our documentation online: https://docs.nanoframework.net/
+==============================================================================
 
-Join our lively Discord community: https://discord.gg/gCyBu8T
+Thanks for installing this .NET nanoFramework library!
+Free and open source, built by a community of contributors.
 
-Report issues: https://github.com/nanoframework/Home/issues
+Learn
+  Documentation           https://docs.nanoframework.net/
+  API reference           https://docs.nanoframework.net/api/nanoFramework.Networking.Sntp.html
 
-Follow us on Twitter: https://twitter.com/nanoframework
+Get help
+  Professional support    https://nanoframework.net/partner-program/?ref=vs-readme
+  Community (Discord)     https://discord.gg/gCyBu8T
+  Report an issue         https://github.com/nanoframework/Home/issues
 
-Follow our YouTube channel: https://www.youtube.com/c/nanoFramework
+Get involved
+  Contribute              https://docs.nanoframework.net/content/contributing/index.html
+  Support the project     https://nanoframework.net/support-nanoframework/?ref=vs-readme
+  Samples                 https://github.com/nanoframework/Samples
+
+Follow us
+  X (Twitter)             https://twitter.com/nanoframework
+  YouTube                 https://www.youtube.com/c/nanoframework
+  LinkedIn                https://www.linkedin.com/company/dotnet-nanoframework
+
+.NET nanoFramework is a .NET Foundation project: https://dotnetfoundation.org
