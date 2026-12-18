@@ -30,32 +30,11 @@ resources:
       endpoint: nanoframework
       ref: refs/heads/main
 
-pool:
-  vmImage: 'windows-latest'
-
-variables:
-  - group: sign-client-credentials
-  - name: DOTNET_NOLOGO
-    value: true  
-  - name: buildConfiguration
-    value: 'Release'
-  - name: solution
-    value: 'nanoFramework.Networking.Sntp.slnx'
-  - name: nugetPackageName
-    value: 'nanoFramework.Networking.Sntp'
-
-steps:
-
-- template: azure-pipelines-templates/v2/class-lib-build.yml@templates
+extends:
+  template: azure-pipelines-templates/v2/class-lib-pipeline.yml@templates
   parameters:
-    sdkVersion: '10.0.x'
+    solution: 'nanoFramework.Networking.Sntp.slnx'
+    packages:
+      - project: 'nanoFramework.Networking.Sntp\nanoFramework.Networking.Sntp.csproj'
+        packageId: 'nanoFramework.Networking.Sntp'
     sonarCloudProject: 'nanoframework_lib-nanoFramework.Networking.Sntp'
-    project: 'nanoFramework.Networking.Sntp\nanoFramework.Networking.Sntp.csproj'
-    packageId: 'nanoFramework.Networking.Sntp'
-    baseBranchName: 'develop'
-
-- template: azure-pipelines-templates/discord-webhook-task.yml@templates
-  parameters:
-    status: 'failure'
-    webhookUrl: '$(DiscordWebhook)'
-    message: ''
