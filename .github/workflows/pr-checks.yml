@@ -11,6 +11,11 @@ permissions:
   contents: read
 
 jobs:
+  check_package_lock:
+    name: nanoFramework
+    uses: nanoframework/nf-tools/.github/workflows/check-package-lock-v2.yml@main
+    with:
+      solution: 'nanoFramework.Networking.Sntp.slnx'
   check_packages_updated:
     name: nanoFramework
     uses: nanoframework/nf-tools/.github/workflows/check-packages-updated-v2.yml@main

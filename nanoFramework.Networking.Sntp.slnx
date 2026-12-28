@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/Solution Items/">
+    <File Path="global.json" />
     <File Path="NuGet.Config" />
     <File Path="version.json" />
   </Folder>
