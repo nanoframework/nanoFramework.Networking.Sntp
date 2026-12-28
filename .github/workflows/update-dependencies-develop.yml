@@ -16,10 +16,10 @@ on:
 jobs:
   update-dependencies:
     name: nanoFramework
-    uses: nanoframework/nf-tools/.github/workflows/update-dependencies.yml@main
+    uses: nanoframework/nf-tools/.github/workflows/update-dependencies-v2.yml@main
     secrets: inherit
     with:
-      solutionsToCheck: 'nanoFramework.Networking.Sntp.sln'
+      solutionsToCheck: 'nanoFramework.Networking.Sntp.slnx'
       previewPackages: true
       branchToPr: 'develop'
  
