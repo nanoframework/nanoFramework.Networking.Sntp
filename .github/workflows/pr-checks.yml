@@ -1,0 +1,18 @@
+# Copyright (c) .NET Foundation and Contributors
+# See LICENSE file in the project root for full license information.
+
+name: PR Checks
+run-name: PR checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check_packages_updated:
+    name: nanoFramework
+    uses: nanoframework/nf-tools/.github/workflows/check-packages-updated-v2.yml@main
+    with:
+      solution: 'nanoFramework.Networking.Sntp.slnx'
