@@ -26,6 +26,7 @@
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     <ContinuousIntegrationBuild Condition="'$(TF_BUILD)' == 'true'">True</ContinuousIntegrationBuild>
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <RestoreLockedMode Condition="'$(TF_BUILD)' == 'True' or '$(ContinuousIntegrationBuild)' == 'True'">true</RestoreLockedMode>
 
     <NanoIsCoreLibrary>true</NanoIsCoreLibrary>
     <NanoGenerateStubsDirectory>bin\$(Configuration)\Stubs</NanoGenerateStubsDirectory>
@@ -49,8 +50,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="nanoFramework.CoreLibrary" Version="2.0.0-preview.137" />
-    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.405">
+    <PackageReference Include="nanoFramework.CoreLibrary" Version="2.0.0-preview.149" />
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="11.0.101">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>build; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
